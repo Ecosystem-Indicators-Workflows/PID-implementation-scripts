@@ -1,0 +1,142 @@
+{
+  "title": "Cross-referencing New South Wales Plant Community Types (PCTs) to the IUCN Global Ecosystem Typology: 90m Best-Candidate Spatial Synthesis",
+  "doi": "10.5281/zenodo.24398850",
+  "publication_date": "2026-11-21",
+  "description": "<p>This dataset provides a 90 m spatial synthesis and tabular lookup cross-referencing the Plant Community Types (<strong>PCT<\/strong>) of the NSW State Vegetation Type Map (SVTM Pre-clearing C3.0; 1528 PCTs in the BioNet list) to Level 3 Ecosystem Functional Groups (EFGs) of the <strong>IUCN Global Ecosystem Typology (IUCN GET)<\/strong>.<\/p>\n\n<p>Cross-referencing relationships were established by 2 domain experts using fuzzy membership values; the latest assessment of each interpreter is used. This package provides the synthesised <strong>best-candidate ('winner-takes-all')<\/strong> spatial layers (1528 PCTs assigned to 30 IUCN GET Ecosystem Functional Groups, of which 1474 PCTs are on the map), along with pixel-level membership proportions, number of supporting interpreters, tabular cross-reference tables, and GIS styling files. PCTs that no interpreter cross-referenced are not mapped. The 5 m source map was resampled to 90 m by using modal value for categorical variables and median values for quantitative variables.<\/p>\n\n<p>The EFG <strong>T5.6 Semi-arid woodlands<\/strong> is used by the interpreters but is not in the IUCN GET Level 3 list; it is mapped with pixel value 35.<\/p>\n\n<p><strong>Attribution requirement:<\/strong> Spatial layers are derived from the NSW State Vegetation Type Map (SVTM) Pre-clearing PCT, release C3.0, &copy; State Government of NSW and NSW Department of Climate Change, Energy, the Environment and Water 2020, available via the <a href=\"https://datasets.seed.nsw.gov.au/dataset/nsw-state-vegetation-type-map\">SEED portal<\/a>.<\/p>",
+  "access_right": "embargoed",
+  "embargo_date": "2027-06-01",
+  "creators": [
+    {
+      "name": "Tozer, Mark G.",
+      "affiliation": "Centre for Ecosystem Science, UNSW Sydney",
+      "orcid": "0000-0002-7373-0077"
+    },
+    {
+      "name": "Ferrer-Paris, José R.",
+      "affiliation": "Centre for Ecosystem Science, UNSW Sydney; IUCN Commission on Ecosystem Management",
+      "orcid": "0000-0002-9554-3395"
+    },
+    {
+      "name": "Singh, Abhimanyu Raj",
+      "affiliation": "Centre for Ecosystem Science, UNSW Sydney; QCIF",
+      "orcid": "0000-0002-2279-7060"
+    },
+    {
+      "name": "Gould, Elliot",
+      "affiliation": "Centre for Ecosystem Science, UNSW Sydney",
+      "orcid": "0000-0002-6585-538X"
+    },
+    {
+      "name": "Keith, David A.",
+      "affiliation": "Centre for Ecosystem Science, UNSW Sydney; IUCN Commission on Ecosystem Management",
+      "orcid": "0000-0002-7627-4150"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Connolly, Daniel",
+      "affiliation": "NSW Department of Climate Change, Energy, the Environment and Water",
+      "type": "Researcher"
+    },
+    {
+      "name": "Tierney, David",
+      "affiliation": "NSW Department of Climate Change, Energy, the Environment and Water",
+      "type": "Researcher"
+    }
+  ],
+  "keywords": [
+    "IUCN Global Ecosystem Typology",
+    "Ecosystem Functional Groups",
+    "cross-referencing",
+    "vegetation mapping",
+    "expert elicitation",
+    "fuzzy membership",
+    "GeoTIFF",
+    "Global Ecosystems Atlas",
+    "Ecosystem Indicators Workflows",
+    "New South Wales",
+    "Plant Community Types",
+    "New South Wales"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41586-022-05318-4",
+      "relation": "cites",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2305/CPPC6126",
+      "relation": "cites",
+      "resource_type": "publication-book",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://w3id.org/iucn-get/IUCNEcosystemTypology",
+      "relation": "cites",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Ecosystem-Indicators-Workflows/NSWPCT-XREF",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://datasets.seed.nsw.gov.au/dataset/nsw-state-vegetation-type-map",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.environment.nsw.gov.au/publications/bionet-plant-community-type-data",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "version": "0.1.0",
+  "language": "eng",
+  "custom": {
+    "code:codeRepository": "https://github.com/Ecosystem-Indicators-Workflows/NSWPCT-XREF",
+    "code:programmingLanguage": [
+      {
+        "id": "r",
+        "title": {
+          "en": "R"
+        }
+      }
+    ],
+    "code:developmentStatus": {
+      "id": "active",
+      "title": {
+        "en": "Active"
+      }
+    }
+  },
+  "grants": [
+    {
+      "id": "10.13039/501100000923::IL240100030"
+    },
+    {
+      "id": "038sjwq14::PLT019"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "imprint_publisher": "Zenodo",
+  "communities": [
+    {
+      "identifier": "ecosystem-specific-indicatos"
+    },
+    {
+      "identifier": "iucn-rle"
+    }
+  ],
+  "notes": "This work was supported by the ARC Industry Laureate Fellowship Project 'Foundations for leading the nature positive ecosystem conservation agenda' (IL240100030) led by Professor David Keith at UNSW Sydney, and the Ecosystem Indicators Workflows (EIW) project, a co-investment partnership with the Australian Research Data Commons (ARDC). The ARDC is enabled by the National Collaborative Research Infrastructure Strategy (NCRIS). Source spatial data: NSW State Vegetation Type Map (SVTM) Pre-clearing, release C3.0, NSW Department of Climate Change, Energy, the Environment and Water, ©; State Government of NSW and NSW Department of Climate Change, Energy, the Environment and Water 2020, via the SEED portal; Plant Community Types from BioNet, NSW Department of Climate Change, Energy, the Environment and Water.",
+  "upload_type": "dataset",
+  "prereserve_doi": {
+    "doi": "10.5281/zenodo.24398850",
+    "recid": 24398850
+  }
+}

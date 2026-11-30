@@ -17,11 +17,11 @@
 ##
 ## Recommended usage:
 ## > Sandbox test (default):
-##   Rscript inc/zenodo-upload-draft.R
+##   Rscript zenodo-upload-draft.R
 ## > Production Zenodo draft:
-##   ZENODO_ENV=production Rscript inc/zenodo-upload-draft.R
+##   ZENODO_ENV=production Rscript zenodo-upload-draft.R
 ## > Update an existing draft deposit (replace files & metadata in-place):
-##   ZENODO_DEPOSIT_ID=1234567 Rscript inc/zenodo-upload-draft.R
+##   ZENODO_DEPOSIT_ID=1234567 Rscript zenodo-upload-draft.R
 
 library(httr2)
 library(jsonlite)

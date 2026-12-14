@@ -187,6 +187,12 @@ for (fname in files_to_upload) {
     req_method("PUT") |>
     req_auth_bearer_token(token) |>
     req_body_file(fpath) |>
+    req_timeout(60 * 60) |>
+    req_retry(
+      max_tries = 3,
+      retry_on_failure = TRUE,
+      is_transient = \(resp) resp_status(resp) %in% c(502, 503, 504)
+    ) |>
     req_perform()
 }
 
